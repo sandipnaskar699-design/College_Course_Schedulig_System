@@ -1,0 +1,16 @@
+Group: CSE-4A
+Day/Period,P1,P2,P3,P4,P5,P6
+Mon,Computer Networks [Dutta] (R102),Computer Networks [Dutta] (R102),Computer Networks [Dutta] (R102),DAA Theory [Basak] (R101),DAA Theory [Basak] (R101),DAA Theory [Basak] (R101)
+Tue,DAA Lab [Basak] (LabA),DAA Lab [Basak] (LabA),Discrete Maths [Sarkar] (R101),Discrete Maths [Sarkar] (R101),DBMS Theory [Sen] (R101),DBMS Theory [Sen] (R101)
+Wed,DBMS Theory [Sen] (R101),DBMS Lab [Sen] (LabA),DBMS Lab [Sen] (LabA),-,-,-
+Thu,-,-,-,-,-,-
+Fri,-,-,-,-,-,-
+
+Group: CSE-4B
+Day/Period,P1,P2,P3,P4,P5,P6
+Mon,DAA Theory [Basak] (R101),DAA Theory [Basak] (R101),DAA Theory [Basak] (R101),Computer Networks [Dutta] (R102),Computer Networks [Dutta] (R102),Computer Networks [Dutta] (R102)
+Tue,Discrete Maths [Sarkar] (R101),Discrete Maths [Sarkar] (R101),DAA Lab [Roy] (LabA),DAA Lab [Roy] (LabA),DBMS Theory [Ghosh] (R102),DBMS Theory [Ghosh] (R102)
+Wed,DBMS Theory [Ghosh] (R102),DBMS Lab [Ghosh] (LabB),DBMS Lab [Ghosh] (LabB),-,-,-
+Thu,-,-,-,-,-,-
+Fri,-,-,-,-,-,-
+
